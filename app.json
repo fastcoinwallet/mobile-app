@@ -1,0 +1,68 @@
+{
+  "name": "Fast Coin Wallet",
+  "version": "1.0.1",
+  "displayName": "Fast Coin Wallet",
+  "icon": "./src/static/icon.png",
+  "scheme": "fastCoinWallet",
+  "newArchEnabled": true,
+  "primaryColor": "#181C27",
+  "backgroundColor": "#181C27",
+  "plugins": [
+    "expo-secure-store",
+    [
+      "expo-splash-screen",
+      {
+        "image": "./src/static/icon.png",
+        "imageWidth": 200,
+        "resizeMode": "contain",
+        "backgroundColor": "#000b1f"
+      }
+    ],
+    [
+      "expo-build-properties",
+      {
+        "android": {
+          "targetSdkVersion": 35
+        }
+      }
+    ],
+    [
+      "./plugins/withCustomGradleProperties"
+    ]
+  ],
+  "android": {
+    "versionCode": 329,
+    "edgeToEdgeEnabled": true,
+    "package": "com.shapeshift.droid_shapeshift",
+    "adaptiveIcon": {
+      "foregroundImage": "./src/static/adaptive-icon.png",
+      "backgroundColor": "#181C27"
+    },
+    "softwareKeyboardLayoutMode": "pan",
+    "blockedPermissions": [
+      "android.permission.ACTIVITY_RECOGNITION"
+    ],
+    "permissions": [
+      "android.permission.CAMERA"
+    ]
+  },
+  "ios": {
+    "bundleIdentifier": "network.fastwallet.app",
+    "supportsTablet": true,
+    "infoPlist": {
+      "ITSAppUsesNonExemptEncryption": false,
+      "NSCameraUsageDescription": "This app uses the camera to scan QR codes for addresses."
+    }
+  },
+  "owner": "fastwallet",
+  "slug": "mobile-app",
+  "extra": {
+    "eas": {
+      "projectId": "6ecf0849-811e-4291-abe2-a994db46aec6"
+    }
+  },
+  "updates": {
+    "url": "https://u.expo.dev/6ecf0849-811e-4291-abe2-a994db46aec6"
+  },
+  "runtimeVersion": "1.0.1"
+}
